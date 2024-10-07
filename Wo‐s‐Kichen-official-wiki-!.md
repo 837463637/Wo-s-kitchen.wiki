@@ -13,6 +13,6 @@ handoff(wood)
 Buying carrots:
 buy(radish)
 Buy a faucet:
-buy(tap)
+Buy (faucet)
 
 Okay, the 1.0.1 wiki is complete
