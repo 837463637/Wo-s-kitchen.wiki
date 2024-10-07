@@ -31,7 +31,7 @@ Prepare 2 folder programs in the game directory
 
 The first folder: Enter the game directory: \ppy
 
-Second folder: Enter game directory: \ xx mode - Gate
+Second folder: Enter game directory: \ xx-Game - Gate
 
 Drag 'Main.exe' from the second folder to 'Pythn.exe' in the first folder (open it with Pythn.exe)
 
@@ -45,6 +45,6 @@ Press Shift+F10 to start the game on the interface, and lift the bar below to re
 
 Other video tutorials
 
-Attention: The Archive_data-S1.parma of \ Story Mode - Gate is the archive of the Story Mode. Deleting it will clear all data
+Attention: The Archive_data-S1.parma of \ 剧情模式-Game - Gate is the archive of the Story Mode. Deleting it will clear all data
 
 Don't mess with or modify the code, don't delete it randomly
