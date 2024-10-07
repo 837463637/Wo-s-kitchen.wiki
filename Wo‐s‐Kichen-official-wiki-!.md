@@ -1,4 +1,4 @@
-Welcome to the Wo-s-kitchen 1.0.1's wiki!
+Welcome to the Wo-s-kitchen 1.0.1 - 1.0.2 +'s wiki!
 ### 1.Go to the code
 1.1 [Game](https://github.com/837463637/Wo-s-kitchen/)
 1.2 reference[document](https://github.com/user-attachments/files/17272131/1.txt)
@@ -15,4 +15,4 @@ buy(radish)
 Buy a faucet:
 Buy (faucet)
 
-Okay, the 1.0.1 wiki is complete
+Okay, the 1.0.1+ wiki is complete
