@@ -1,3 +1,5 @@
+
+1.0.2 How to open it（怎么打开）
 English:
 Game opening method:
 1. Extremely poor method
@@ -28,3 +30,6 @@ Other reference videos
 注意事项：\剧情模式-Game的Archive_data-S1.parma为剧情模式存档，删除将清除所有数据
 别整活和改代码，别乱删
 其余参考视频
+
+The author is really Chinese  - awa
+作者真是中国人awa
