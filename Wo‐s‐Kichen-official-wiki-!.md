@@ -9,6 +9,7 @@ Go to the forest:
 handoff(wood)
 ### 2.purchaseCode
 2.1 Still a reference [document](https://github.com/user-attachments/files/17272144/2.txt)
+
 Buying carrots:
 buy(radish)
 Buy a faucet:
